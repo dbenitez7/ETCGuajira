@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import TabNavigation from '../components/TabNavigation';
 import PreliminaryInformationForm from '../components/PreliminaryInformationForm';
+import ParticipacionControlSocialEscolarForm from '../components/ParticipacionControlSocialEscolarForm';
 import InstalacionesFisicasForm from '../components/InstalacionesFisicasForm';
 import AlmacenamientoForm from '../components/AlmacenamientoForm';
 import PreparacionForm from '../components/PreparacionForm';
@@ -58,6 +59,11 @@ const MonitoringModule: React.FC = () => {
       id: 'salud-ocupacional-control-social',
       label: 'Salud ocupacional y control social',
       component: <SaludOcupacionalControlSocialForm />
+    },
+    {
+      id: 'participacion-control-social-escolar',
+      label: 'Participación ciudadana y Control Social Escolar',
+      component: <ParticipacionControlSocialEscolarForm />
     }
   ];
 
