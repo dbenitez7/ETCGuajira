@@ -68,20 +68,20 @@ const MonitoringModule: React.FC = () => {
   ];
 
   return (
-    <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-      <div className="bg-blue-700 text-white p-6">
-        <h2 className="text-2xl font-bold">SEDES EDUCATIVAS</h2>
-        <p className="text-blue-100 mt-2">Sistema de verificación y control de calidad</p>
-      </div>
-      
-      <TabNavigation 
-        tabs={tabs} 
-        activeTab={activeTab} 
-        onTabChange={setActiveTab} 
-      />
-      
-      <div className="p-6">
-        {tabs.find(tab => tab.id === activeTab)?.component}
+    <div className="bg-gradient-to-br from-blue-50 via-white to-blue-100 min-h-screen py-8">
+      <div className="max-w-5xl mx-auto">
+        <header className="bg-gradient-to-r from-blue-700 to-blue-500 rounded-xl shadow-lg p-8 mb-8 flex flex-col items-center">
+          <h1 className="text-3xl md:text-4xl font-extrabold text-white tracking-wide mb-2">SEDES EDUCATIVAS</h1>
+          <p className="text-blue-100 text-lg">Sistema de verificación y control de calidad</p>
+        </header>
+        <TabNavigation 
+          tabs={tabs} 
+          activeTab={activeTab} 
+          onTabChange={setActiveTab} 
+        />
+        <section className="bg-white rounded-xl shadow-lg p-8 mt-2 mb-8">
+          {tabs.find(tab => tab.id === activeTab)?.component}
+        </section>
       </div>
     </div>
   );
